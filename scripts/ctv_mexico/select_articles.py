@@ -1,16 +1,16 @@
 import csv
 import random
 
-SOURCE_FILE = '../data/clean_ctv_mexico_all.csv'
-FINAL_FILE = '../data/ctv_mexico_selected.csv'
-TARGET = 63 # articles per outlet
+SOURCE_FILE = '../data/ctv_mexico/clean_ctv_mexico_all.csv'
+FINAL_FILE = '../data/ctv_mexico/ctv_mexico_selected.csv'
+TARGET = 64 # articles per outlet
 
 domains = {
             'Mexico News Daily': 'mexiconewsdaily.com',
             'CTV News': 'ctvnews.ca',
 }
 
-# randomly pick 63 articles per news outlet
+# randomly pick 64 articles per news outlet
 def select():
     random.seed(2026)
 
