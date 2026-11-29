@@ -1,0 +1,130 @@
+Outlet,Month,Year,Status,Retrieved,Available
+Fox News,2021-01,2021,empty,0,0
+Fox News,2021-02,2021,empty,0,0
+Fox News,2021-03,2021,empty,0,0
+Fox News,2021-04,2021,empty,0,0
+Fox News,2021-05,2021,empty,0,0
+Fox News,2021-06,2021,empty,0,0
+Fox News,2021-07,2021,empty,0,0
+Fox News,2021-08,2021,empty,0,0
+Fox News,2021-09,2021,empty,0,0
+Fox News,2021-10,2021,empty,0,0
+Fox News,2021-11,2021,articles,3,30
+Fox News,2021-12,2021,articles,3,277
+Fox News,2022-01,2022,articles,3,355
+Fox News,2022-02,2022,articles,3,234
+Fox News,2022-03,2022,articles,3,333
+Fox News,2022-04,2022,articles,3,303
+Fox News,2022-05,2022,articles,3,266
+Fox News,2022-06,2022,articles,3,292
+Fox News,2022-07,2022,articles,3,227
+Fox News,2022-08,2022,empty,0,0
+Fox News,2022-09,2022,empty,0,0
+Fox News,2022-10,2022,empty,0,0
+Fox News,2022-11,2022,empty,0,0
+Fox News,2022-12,2022,empty,0,0
+Fox News,2023-01,2023,empty,0,0
+Fox News,2023-02,2023,empty,0,0
+Fox News,2023-03,2023,empty,0,0
+Fox News,2023-04,2023,empty,0,0
+Fox News,2023-05,2023,empty,0,0
+Fox News,2023-06,2023,empty,0,0
+Fox News,2023-07,2023,empty,0,0
+Fox News,2023-08,2023,empty,0,0
+Fox News,2023-09,2023,articles,3,39
+Fox News,2023-10,2023,articles,3,153
+Fox News,2023-11,2023,articles,3,171
+Fox News,2023-12,2023,articles,3,135
+Fox News,2024-01,2024,articles,3,201
+Fox News,2024-02,2024,articles,3,171
+Fox News,2024-03,2024,articles,3,190
+Fox News,2024-04,2024,articles,3,156
+Fox News,2024-05,2024,articles,3,186
+Fox News,2024-06,2024,articles,3,219
+Fox News,2024-07,2024,articles,3,338
+Fox News,2024-08,2024,articles,3,137
+Fox News,2024-09,2024,articles,3,103
+Fox News,2024-10,2024,articles,3,129
+Fox News,2024-11,2024,articles,3,105
+Fox News,2024-12,2024,articles,3,101
+Fox News,2025-01,2025,articles,3,65
+CBC News,2021-01,2021,empty,0,0
+CBC News,2021-02,2021,empty,0,0
+CBC News,2021-03,2021,articles,1,1
+CBC News,2021-04,2021,empty,0,0
+CBC News,2021-05,2021,articles,1,1
+CBC News,2021-06,2021,empty,0,0
+CBC News,2021-07,2021,empty,0,0
+CBC News,2021-08,2021,empty,0,0
+CBC News,2021-09,2021,empty,0,0
+CBC News,2021-10,2021,empty,0,0
+CBC News,2021-11,2021,articles,3,7
+CBC News,2021-12,2021,articles,3,36
+CBC News,2022-01,2022,articles,3,35
+CBC News,2022-02,2022,articles,3,53
+CBC News,2022-03,2022,articles,3,58
+CBC News,2022-04,2022,articles,3,34
+CBC News,2022-05,2022,articles,3,41
+CBC News,2022-06,2022,articles,3,38
+CBC News,2022-07,2022,articles,3,40
+CBC News,2022-08,2022,articles,3,38
+CBC News,2022-09,2022,articles,3,45
+CBC News,2022-10,2022,articles,3,34
+CBC News,2022-11,2022,articles,3,44
+CBC News,2022-12,2022,articles,3,21
+CBC News,2023-01,2023,articles,3,47
+CBC News,2023-02,2023,articles,3,42
+CBC News,2023-03,2023,articles,3,69
+CBC News,2023-04,2023,articles,3,41
+CBC News,2023-05,2023,articles,3,32
+CBC News,2023-06,2023,articles,3,27
+CBC News,2023-07,2023,articles,3,26
+CBC News,2023-08,2023,articles,3,31
+CBC News,2023-09,2023,articles,3,36
+CBC News,2023-10,2023,articles,3,45
+CBC News,2023-11,2023,articles,3,36
+CBC News,2023-12,2023,articles,3,34
+CBC News,2024-01,2024,articles,3,38
+CBC News,2024-02,2024,articles,3,47
+CBC News,2024-03,2024,articles,3,34
+CBC News,2024-04,2024,articles,3,45
+CBC News,2024-05,2024,articles,3,37
+CBC News,2024-06,2024,articles,3,40
+CBC News,2024-07,2024,articles,3,58
+CBC News,2024-08,2024,articles,3,32
+CBC News,2024-09,2024,articles,3,33
+CBC News,2024-10,2024,articles,3,27
+CBC News,2024-11,2024,articles,3,52
+CBC News,2024-12,2024,articles,3,24
+CBC News,2025-01,2025,articles,3,46
+
+=== Fox News (foxnews.com) ===
+Articles retrieved: 78
+Months: 49 total | 26 with articles | 23 empty | 0 not fetched yet
+Empty months: 2021-01, 2021-02, 2021-03, 2021-04, 2021-05, 2021-06, 2021-07, 2021-08, 2021-09, 2021-10, 2022-08, 2022-09, 2022-10, 2022-11, 2022-12, 2023-01, 2023-02, 2023-03, 2023-04, 2023-05, 2023-06, 2023-07, 2023-08
+Articles available on the API for the 49 months with a log entry: 4916 (we keep at most 3 per month)
+
+       Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec  | Total Empty Left
+2021     0   0   0   0   0   0   0   0   0   0   3   3  |     6    10    0
+2022     3   3   3   3   3   3   3   0   0   0   0   0  |    21     5    0
+2023     0   0   0   0   0   0   0   0   3   3   3   3  |    12     8    0
+2024     3   3   3   3   3   3   3   3   3   3   3   3  |    36     0    0
+2025     3   -   -   -   -   -   -   -   -   -   -   -  |     3     0    0
+
+=== CBC News (cbc.ca) ===
+Articles retrieved: 119
+Months: 49 total | 41 with articles | 8 empty | 0 not fetched yet
+Empty months: 2021-01, 2021-02, 2021-04, 2021-06, 2021-07, 2021-08, 2021-09, 2021-10
+Articles available on the API for the 49 months with a log entry: 1505 (we keep at most 3 per month)
+
+       Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec  | Total Empty Left
+2021     0   0   1   0   1   0   0   0   0   0   3   3  |     8     8    0
+2022     3   3   3   3   3   3   3   3   3   3   3   3  |    36     0    0
+2023     3   3   3   3   3   3   3   3   3   3   3   3  |    36     0    0
+2024     3   3   3   3   3   3   3   3   3   3   3   3  |    36     0    0
+2025     3   -   -   -   -   -   -   -   -   -   -   -  |     3     0    0
+
+=== All outlets ===
+Outlet                   Articles  Months+  Empty  Left
+Fox News                       78       26     23     0
+CBC News                      119       41      8     0
