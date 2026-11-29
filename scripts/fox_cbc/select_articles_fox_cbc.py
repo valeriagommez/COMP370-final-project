@@ -66,9 +66,9 @@ def select(name):
     SELECTED_DIR.mkdir(parents=True, exist_ok=True)
     with open(final_file, 'w', encoding='utf-8-sig', newline='') as f:
         writer = csv.writer(f)
-        writer.writerow(['Title', 'Snippet', 'Date_published', 'News_outlet'])
+        writer.writerow(['Title', 'Snippet', 'Date_published', 'News_outlet', 'URL'])
         for r in picked:
-            writer.writerow([r['Title'], r['Snippet'], r['Published'], r['Outlet']])
+            writer.writerow([r['Title'], r['Snippet'], r['Published'], r['Outlet'], r['URL']])
 
     print('Saved', len(picked), 'articles to', final_file)
 
