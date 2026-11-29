@@ -139,7 +139,7 @@ class CollectArticles:
         self.pause = pause
 
         self.root = Path(root).resolve() if root else find_project_root()
-        self.out_dir = self.root / 'data' / output
+        self.out_dir = self.root / 'data' / output / 'fetched'
         self.files = {
             name: {
                 'raw':   self.out_dir / f'{slugify(name)}_all.csv',         # all possible articles
