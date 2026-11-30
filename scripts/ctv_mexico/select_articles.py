@@ -52,9 +52,9 @@ def select():
 
     with open(FINAL_FILE, 'w', encoding='utf-8-sig', newline='') as f:
         writer = csv.writer(f)
-        writer.writerow(['Title', 'Snippet', 'Date_published', 'News_outlet'])
+        writer.writerow(['Title', 'Snippet', 'Date_published', 'News_outlet', 'URL'])
         for r in final:
-            writer.writerow([r['Title'], r['Snippet'], r['Published'], r['Outlet']])
+            writer.writerow([r['Title'], r['Snippet'], r['Published'], r['Outlet'], r['URL']])
 
     print('Saved', len(final), 'articles to', FINAL_FILE)
 
